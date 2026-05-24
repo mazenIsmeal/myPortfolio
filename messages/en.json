@@ -1,0 +1,83 @@
+{
+  "Hero": {
+    "title": "Frontend Developer",
+    "desc": "I build modern web applications",
+    "available": "Available for freelance work",
+    "Idesign": "I design",
+    "top": "top notch",
+    "websites": "websites",
+    "text": "Front-End Developer who turns ideas into fast, beautiful, and responsive web experiences. From landing pages to full React apps",
+    "Hi, I&apos;m": "Hi, I&apos;m",
+    "name": "Mazen Ashraf",
+    "View Portfolio": "View Portfolio",
+    "contact": "Contact Me"
+  },
+
+
+  "items": {
+    "Projects Completed": "Projects Completed",
+    "Client Satisfaction": "Client Satisfaction",
+    "Technologies Mastered": "Technologies Mastered"
+  },
+
+  "services": {
+    "What I do": "What I do",
+    "Services we're providing": "Services we're providing",
+    "that derive 99% result 🤌": "that derive 99% result 🤌",
+    "userResearch": "User Research",
+    "userResearchDesc": "Understanding your users deeply to build interfaces they actually love to use.",
+
+    "uiDesign": "UI Designing",
+    "uiDesignDesc": "Pixel-perfect, accessible, and stunning UI components and layouts.",
+
+    "frontendPerformance": "Front-End Performance Optimization",
+    "frontendPerformanceDesc": "Optimizing loading speed, rendering, and overall user experience.",
+
+    "nextjsDevelopment": "Next.js Development",
+    "nextjsDevelopmentDesc": "Building modern, SEO-friendly, and high-performance web applications with Next.js.",
+
+    "stateManagement": "State Management Solutions",
+    "stateManagementDesc": "Managing complex application states efficiently using modern tools.",
+
+    "cleanCode": "Clean & Scalable Code",
+    "cleanCodeDesc": "Writing maintainable front-end architecture for long-term scalability.",
+
+    "modernWeb": "Modern Web Experiences",
+    "modernWebDesc": "Creating fast, interactive, and visually polished digital products."
+  },
+
+  "skills": {
+    "tech": "Tech Stack",
+    "tools": "Tools & Technologies I work with"
+  },
+
+  "Portfolio": {
+    "work": "My Work",
+    "pro": "My Portfolio 🗂️"
+  },
+
+  "testimonials": {
+    "one": "Mazen delivered exactly what we needed — clean code, fast turnaround, and a beautiful final product. Highly recommend!",
+    "two": "Great attention to detail. The site is responsive, fast, and exactly what I envisioned. Will definitely work with him again.",
+    "three": "Delivered a design that connects perfectly with our brand. Smooth communication and professional work from start to finish.",
+    "SocialProof": "Social Proof",
+    "four": "Here`s what my clients are",
+    "five": "saying about my work"
+  },
+
+  "contact": {
+    "one": "Let`s start designing",
+    "two": "your project ✦",
+    "three": "Got an idea? Let`s build it together. I`m available for freelance projects, collaborations, and full-time opportunities. Reach out and let`s make something great.",
+    "btn": "Send me a message →"
+  },
+
+  "footer": {
+    "footerName": "Mazen Ashraf ✦",
+    "text": "Front-End Developer · Cairo, Egypt"
+  },
+
+  "Navbar": {
+    "HireMe": "Hire Me"
+  }
+}
